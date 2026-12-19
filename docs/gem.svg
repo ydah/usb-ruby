@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>usb-ruby</title>
-  <path fill="#21a658" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#3bd85b" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#187b54" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#29d15b" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M40 31v9M26 47v-7h28v7M35 22h10v9H35z M21 47h10v9H21z M49 47h10v9H49z" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>usb-ruby — Ruby USB plug</title>
+  <rect fill="#7E8FA7" x="27" y="6" width="46" height="34" rx="3"/>
+  <rect fill="#2C3A56" x="35" y="16" width="10" height="12" rx="1"/>
+  <rect fill="#2C3A56" x="55" y="16" width="10" height="12" rx="1"/>
+  <rect fill="#CD3552" x="17" y="36" width="66" height="46" rx="9"/>
+  <rect fill="#922547" x="40" y="81" width="20" height="14" rx="3"/>
+  <path fill="#FFB7A4" d="M29 56 39 46H61L71 56 50 75Z"/>
+  <path fill="#FF7169" d="M40 56H60L50 75Z"/>
 </svg>
